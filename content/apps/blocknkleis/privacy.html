@@ -1,0 +1,70 @@
+<div class="app-intro">
+<p class="sub">Last updated: December 2, 2026</p>
+<p>BlockNKleis is a privacy and safety app: a browser add-on (Chrome, Edge, Firefox and others), an Android
+app and a desktop helper (BlockNKleis Connect). It is built so that we don't need your personal information:
+there are no accounts, no advertising, no tracking and no analytics, and we never sell or share data. This
+section explains what happens to your data in BlockNKleis.</p>
+</div>
+
+<section id="blocknkleis-privacy-on-your-device">
+<h3>What stays on your device</h3>
+<ul>
+<li><b>Your vault.</b> Your details (name, contact, address, work and education), answers you chose to save
+    from forms, documents (résumé, cover letter and others), job applications (company, job title, links,
+    job ad text, status, notes), sign-in codes, secure notes and masked-email addresses. It is encrypted
+    on your device with AES-256-GCM, with a key made from a passphrase only you know (PBKDF2-SHA256,
+    600,000 rounds). We can't read it and can't recover a forgotten passphrase.</li>
+<li><b>Sign-in codes</b> (2-step sign-in). The setup keys websites give you, the account names, the
+    websites they fill on and any recovery codes you add, inside the encrypted vault. Codes are shown or
+    filled only after you confirm it's you: with your vault passphrase, or with Windows Hello, Touch ID,
+    a phone or a security key in the browser (only a public key is kept; your fingerprint or face never
+    leaves your device and we never see it), or with your screen lock on Android.</li>
+<li><b>Reading a setup QR code.</b> When you choose "Save this site's sign-in code", the add-on takes a
+    picture of the visible part of that tab, reads the QR code on your device and throws the picture away.
+    On Android, scanning uses Google's code scanner (part of Google Play services), which reads the code
+    on your phone; BlockNKleis doesn't get camera access.</li>
+<li><b>Settings.</b> Your VPN website and app list and VPN server details, blocking and reading
+    preferences, tip choices and the app language.</li>
+<li><b>Price history</b> (if on): prices you saw on product pages, to show earlier prices and price drops.</li>
+<li><b>How well VPN countries work for you</b>, kept under scrambled codes, not site names.</li>
+<li>The Android app's <b>private list</b> is encrypted with a key in Android's secure keystore.</li>
+</ul>
+</section>
+
+<section id="blocknkleis-privacy-what-leaves">
+<h3>What leaves your device, and when</h3>
+<ul>
+<li><b>Sync (optional).</b> If you link your browser and phone, the <em>already encrypted</em> vault is
+    stored on our sync server (Cloudflare) so your devices can share it. The server can't decrypt it.
+    Sign-in codes are left out if you choose to keep them on one device. You can delete the synced copy
+    at any time.</li>
+<li><b>VPN traffic</b> for the websites and apps you chose goes through the VPN service you chose: the free
+    Tor network, or your own VPN provider. Other traffic doesn't.</li>
+<li><b>A sign-in code</b> goes to the website or app you are signing in to, when you confirm and fill it.</li>
+<li><b>Masked emails:</b> a site name and a note go to the masked-email service you connected (Firefox
+    Relay, SimpleLogin or addy.io) when you create an address.</li>
+<li><b>Leaked-password check:</b> the first 5 characters of a scrambled code of a new password go to Have I
+    Been Pwned; the password itself never leaves your device.</li>
+<li><b>Brand-new shop warning:</b> a shop's web address goes to rdap.org (public domain registration data).
+    Can be turned off.</li>
+<li><b>Breach alerts</b> (only with your own Have I Been Pwned key): your email addresses go to Have I Been
+    Pwned once a week.</li>
+<li><b>Free articles:</b> a paper's DOI and your contact email go to Unpaywall when you look for a legal
+    free copy.</li>
+<li><b>Files you attach</b> to a form go to the website you are on.</li>
+</ul>
+<p><b>Optional sharing</b> (off unless you turn it on): questions found on forms (never your answers), so
+other users can fill them in; which VPN countries work for a website, sent as a scrambled code and shown to
+others only once at least 3 people reported it, never for websites with age checks. Shared statistics are
+anonymous and kept for 90 days.</p>
+</section>
+
+<section id="blocknkleis-privacy-never">
+<h3>What we never do</h3>
+<ul>
+<li>We never see your passphrase, your vault, your documents or your sign-in codes.</li>
+<li>We never store card numbers, bank account numbers, one-time codes or passwords typed into forms.</li>
+<li>We don't build profiles, show ads, or sell or rent data.</li>
+<li>BlockNKleis never helps get around age checks or paywalls.</li>
+</ul>
+</section>

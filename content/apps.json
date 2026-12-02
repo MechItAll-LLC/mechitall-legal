@@ -78,6 +78,15 @@
    }
   },
   {
+   "id": "blocknkleis",
+   "name": "BlockNKleis",
+   "about": "Privacy and safety: ad blocking, an encrypted vault with autofill and sign-in codes, VPN by site",
+   "package": "com.mechitall.blocknkleis",
+   "platforms": "Android, Chrome, Edge, Firefox, Windows, macOS, Linux",
+   "min_age": 13,
+   "home": "https://mechitall.com/apps/blocknkleis"
+  },
+  {
    "id": "mechitone",
    "name": "MechItOne",
    "about": "One optional account to sign in to MechItAll apps",
