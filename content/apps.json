@@ -84,6 +84,15 @@
    "platforms": "Web; sign-in for our Android, PC and web apps",
    "min_age": 13,
    "home": "https://account.mechitall.com/"
+  },
+  {
+   "id": "blocknkleis",
+   "name": "BlockNKleis",
+   "about": "Privacy and safety app: ad blocking, encrypted vault and autofill, VPN for the sites and apps you choose, scam warnings",
+   "package": "com.mechitall.blocknkleis",
+   "platforms": "Android, Chrome, Edge, Firefox, Windows, macOS, Linux",
+   "min_age": 13,
+   "home": "https://mechitall.com/apps/blocknkleis"
   }
  ]
 }

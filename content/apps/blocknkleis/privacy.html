@@ -1,0 +1,90 @@
+<div class="app-intro">
+<div class="updated">Effective date: December 7, 2026  ·  Last updated: December 7, 2026<br/>Applies to BlockNKleis: the Android app (com.mechitall.blocknkleis), the browser add-on, the BlockNKleis Connect desktop helper and the BlockNKleis sync server</div>
+<div class="lede"><p>BlockNKleis is a privacy and safety app. It blocks ads and trackers, keeps your details in an encrypted vault and fills forms for you, routes the websites and apps you choose through a VPN country, and warns you about scams.</p>
+<p><strong>In short:</strong> BlockNKleis is built so that we don't need your personal information. Your vault is encrypted on your device with a passphrase only you know, and we can't read it. There is no advertising, no tracking and no analytics, and we don't sell data. A few features send small amounts of information when you use them; each is listed below and can be turned off.</p></div>
+</div>
+
+<section id="blocknkleis-privacy-who">
+<h3>1. Who we are</h3>
+<p>MechItAll LLC, Florida, USA ("we," "us") makes BlockNKleis. Contact: <a href="mailto:contact@mechitall.com">contact@mechitall.com</a>. Postal address and registration details are in our <a href="{{link:legal-notice}}">legal notice</a>.</p>
+<p>BlockNKleis is still being developed and new features are added often. When a feature changes what is collected or sent, we update this policy first.</p>
+</section>
+
+<section id="blocknkleis-privacy-device">
+<h3>2. What stays on your device</h3>
+<ul>
+<li><strong>Your vault</strong>: profile details (name, contact, address, work and education), answers you chose to save from forms, documents (résumé, cover letter and others), job applications (company, job title, links, job ad text, status, notes), secure notes and masked-email addresses. It is encrypted with AES-256-GCM using a key made from your passphrase (PBKDF2-SHA256, 600,000 rounds).</li>
+<li><strong>Profiles</strong>: named sets of your details. On Android you can add a phone number, email or address from your contacts with Android's own picker: BlockNKleis only sees the one entry you pick and has no access to your contact list.</li>
+<li><strong>Passwords</strong>, in the encrypted vault. They are offered only on the website they were saved for, filled after you click (on Android, after your fingerprint or screen lock unless BlockNKleis is already unlocked), and saved only when you say yes.</li>
+<li><strong>Payment cards</strong> you add yourself, in the encrypted vault. A card is shown or filled only after you confirm it's you, and only into a payment form when you choose it. BlockNKleis never saves a card you type into a website.</li>
+<li><strong>Documents</strong>, sorted into categories. IDs, money and health papers are marked sensitive and are attached to a website only when you choose them.</li>
+<li><strong>Sign-in codes</strong> (2-step sign-in): the setup keys, account names, the websites they fill on and any recovery codes you add, in the encrypted vault. Codes are shown or filled only after you confirm it's you. Windows Hello, Touch ID and phone unlocks are checked by your device; your fingerprint or face never leaves it and we never see it. Reading a setup QR code happens on your device and the picture is thrown away.</li>
+<li><strong>Passkeys</strong> (Android 14 and later): the private key is kept in your encrypted vault. Websites only get the public key and signatures. To recognise browsers, the app downloads Google's public list of browsers allowed to ask for passkeys once a week.</li>
+<li><strong>Recovery code</strong>: your vault key, encrypted with a recovery code only you have. We can't use it without the code.</li>
+<li><strong>Scam checks</strong>: messages you paste are checked on your device. On Android, if you turn on warnings for incoming messages and allow Notification access, BlockNKleis checks new notifications from messaging and email apps on your phone only. Messages are not stored and never leave your phone.</li>
+<li><strong>What your apps can use</strong> (Android): the permissions your installed apps have, read from Android to show them to you. Nothing is sent anywhere.</li>
+<li><strong>Settings</strong>: your VPN site and app list, VPN server details, blocking, reading and tip preferences, the app language, your price history (if on) and how well VPN countries work for you (kept under scrambled codes, not site names). The Android app's private list is encrypted with a key in Android's secure keystore.</li>
+</ul>
+</section>
+
+<section id="blocknkleis-privacy-sent">
+<h3>3. What leaves your device, and when</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>What</th><th>Where it goes</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Your vault, <strong>encrypted</strong></td><td>Our sync server</td><td>Only if you turn on sync, to share it between your devices. The server can't decrypt it. Sign-in codes are left out if you choose "keep codes on this device only".</td></tr>
+<tr><td>Something you share securely (a password, note or file), <strong>encrypted</strong></td><td>Our sync server</td><td>When you create a share link. It is kept for the time you chose (at most 7 days) or until opened as often as you allowed, then deleted. The key is only in the link, so we can't read it.</td></tr>
+<tr><td>Family space items, <strong>encrypted</strong></td><td>Our sync server</td><td>If you use family sharing. The key comes from the family code, which we never receive.</td></tr>
+<tr><td>Traffic for the sites and apps you chose</td><td>The VPN service you chose: the free Tor network (built in) or your own VPN provider</td><td>Only for the sites and apps on your VPN list</td></tr>
+<tr><td>One sign-in code, password, card or file</td><td>The website or app you are using</td><td>When you confirm and fill it</td></tr>
+<tr><td>A site name and a note</td><td>The masked-email service you connected (Firefox Relay, SimpleLogin or addy.io)</td><td>When you create, turn off or turn on a masked email</td></tr>
+<tr><td>The first 5 characters of a scrambled code (SHA-1) of a password</td><td>Have I Been Pwned</td><td>To warn about leaked passwords. The password itself never leaves your device.</td></tr>
+<tr><td>Your email address(es)</td><td>Have I Been Pwned</td><td>Only if you add your own Have I Been Pwned key for breach alerts (weekly)</td></tr>
+<tr><td>A shop's web address</td><td>rdap.org (public domain registration data)</td><td>On shop pages, to warn about brand-new websites (can be turned off)</td></tr>
+<tr><td>A research paper's DOI and your contact email</td><td>Unpaywall</td><td>When you look for a legal free copy</td></tr>
+<tr><td>Your job search (titles, places)</td><td>Public job feeds (Greenhouse, Lever, Ashby, Remotive, Adzuna)</td><td>When you search for jobs. They see an ordinary request; nothing is sent to us, and BlockNKleis never applies for you.</td></tr>
+</tbody></table></div>
+<p><strong>Optional sharing</strong> (off unless you turn it on): questions found on forms (never your answers) so other users can fill them in; which VPN countries work for a site, sent as a scrambled code and shown to others only once at least 3 people reported it, and never for sites where an age check was seen; your country, to suggest countries that work from where you are. Shared statistics are anonymous and kept for 90 days.</p>
+<p><strong>Technical data.</strong> Like any internet service, Cloudflare, which runs our sync server, processes your IP address and basic request data to deliver requests and protect the server from abuse. We don't keep logs of who synced what.</p>
+<p><strong>Sign in with MechItOne (optional).</strong> If you sign in with MechItOne, MechItAll's shared account, our sync server remembers which encrypted vault belongs to your account, so another browser or the phone app finds it after you sign in. It stores only the vault's storage address and access key, linked to a scrambled (hashed) form of your MechItOne account ID. Your vault stays encrypted with your passphrase, which MechItOne and our server never receive. BlockNKleis keeps your MechItOne name and email on your device to show who is signed in. You can unlink at any time. MechItOne itself is covered by the <a href="https://mechitall.com/legal/apps/mechitone/privacy">MechItOne Privacy Policy</a>.</p>
+</section>
+
+<section id="blocknkleis-privacy-never">
+<h3>4. What we never do</h3>
+<ul>
+<li>We never see your passphrase, your vault contents or your documents.</li>
+<li>We never save card numbers, bank account numbers, one-time codes or passwords that you type into websites.</li>
+<li>We don't build profiles, show ads, or sell or rent data. There are no advertising or analytics trackers.</li>
+<li>We never help anyone get around age checks or paywalls.</li>
+</ul>
+</section>
+
+<section id="blocknkleis-privacy-permissions">
+<h3>5. Permissions</h3>
+<ul>
+<li><strong>VPN</strong> (Android): to route the apps and websites you listed. Other apps aren't in the VPN at all.</li>
+<li><strong>Autofill service</strong> (Android) and the add-on's access to web pages: to block ads and trackers, detect forms and fill them when you ask. Page contents are checked on your device.</li>
+<li><strong>Notification access</strong> (optional, Android): only for scam warnings on incoming messages, checked on your phone.</li>
+<li><strong>Notifications</strong>: for VPN status, reminders and warnings you turned on.</li>
+</ul>
+</section>
+
+<section id="blocknkleis-privacy-children">
+<h3>6. Children</h3>
+<p>BlockNKleis has a Family mode for parents, with PIN-locked settings, SafeSearch and scam warnings always on. We don't knowingly collect information from children, and the app works without giving us any personal information.</p>
+</section>
+
+<section id="blocknkleis-privacy-keep">
+<h3>7. Keeping and deleting data</h3>
+<p>Everything on your device is removed when you uninstall BlockNKleis or delete the vault. A synced vault is replaced each time you sync, and you can delete it from the server at any time. See <a href="{{link:delete}}">how to delete your data</a>.</p>
+</section>
+
+<section id="blocknkleis-privacy-rights">
+<h3>8. Your rights</h3>
+<p>Because we don't hold readable personal data, there is usually nothing we can show, correct or delete on our side, but you can ask us anything about your privacy. People in the EU and UK (GDPR), California (CCPA) and other places have rights to access, delete and object to the processing of their data; the <a href="https://mechitall.com/legal/privacy">MechItAll Privacy Policy</a> explains how to use them.</p>
+</section>
+
+<section id="blocknkleis-privacy-changes">
+<h3>9. Changes</h3>
+<p>We'll post changes here with a new date at the top, and tell you in the app if a change is significant.</p>
+</section>
