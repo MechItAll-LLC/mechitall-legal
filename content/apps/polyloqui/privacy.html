@@ -1,5 +1,5 @@
 <div class="app-intro">
-<p class="sub">Last updated: November 20, 2026</p>
+<p class="sub">Last updated: December 16, 2026</p>
 <p>Polyloqui is built so that as little as possible leaves your phone. Speech recognition,
 translation and voices run on your device whenever it can do them. There are no accounts, no
 advertising and no tracking. This policy explains exactly what happens to your data in the
@@ -76,13 +76,60 @@ service offers a setting not to use our requests to improve its products, it is 
 <section id="polyloqui-privacy-on-the-phone-only">
 <h3>On the phone only</h3>
 <ul>
-<li><b>Translating a sign or menu:</b> the photo is read on the phone (Google ML Kit text recognition,
-    which runs on the device) and deleted straight after; it is never uploaded.</li>
+<li><b>Read and translate:</b> text you type, paste, share or select, and photos of signs, menus or
+    letters, are read and translated on the phone (Google ML Kit, which runs on the device). A photo is
+    deleted straight after it is read; it is never uploaded. Texts you choose to save stay in the app's
+    storage on your phone until you delete them or uninstall the app; sharing one as a file is up to you.</li>
+<li><b>Finding addresses, phone numbers and dates</b> in a text, and <b>writing by hand</b>, use Google
+    ML Kit on the phone. The first time, the phone downloads the model for that language from Google;
+    your text and your handwriting never leave the phone. Tapping a find hands it to the app you choose
+    (maps, phone, calendar, browser).</li>
 <li><b>Live captions</b> and <b>name alerts</b> run on the phone; nothing is recorded or sent. When the
     phone hears your name it buzzes, and so does your watch if one is connected.</li>
 <li><b>Your phrasebook</b> (lines you save from the interpreter) stays on the phone.</li>
 <li><b>NFC tags:</b> writing a room link to a tag happens on the phone; the tag holds only the link.</li>
 <li><b>Ratings:</b> the app may ask Google Play to show its rating card once; we do not see your rating.</li>
+</ul>
+</section>
+
+<section id="polyloqui-privacy-look-ups-and-prices">
+<h3>Dictionary look-ups and prices (only when you tap)</h3>
+<ul>
+<li><b>Look it up:</b> when you tap "Look it up" on a word, the app sends that one word (nothing else
+    from the text, and nothing about you) to Wiktionary (Wikimedia Foundation) for its meanings, to
+    Tatoeba for example sentences, and an English or Spanish word also to Datamuse for similar words.
+    Each handles the request under its own privacy policy. If you have downloaded the dictionary for
+    that language, the meanings come from your phone and the word is not sent to Wiktionary.</li>
+<li><b>Dictionaries for this phone:</b> if you choose to download one, the app fetches it from our
+    helper on Cloudflare. It is a file of word meanings from Wiktionary (CC BY-SA, prepared by
+    kaikki.org); nothing about you is sent beyond what any download needs.</li>
+<li><b>Prices in your currency:</b> when you tap "Show prices in …", the app sends only the two currency
+    codes (for example EUR and USD) to Frankfurter, a free service publishing European Central Bank rates,
+    and works out the amounts on the phone. Your home currency comes from your phone's region setting.</li>
+</ul>
+</section>
+
+<section id="polyloqui-privacy-better-translations">
+<h3>Better translations you teach (optional)</h3>
+<ul>
+<li><b>On your phone:</b> when you tap "Suggest a better translation" and save, the word, phrase or
+    sentence and your translation are kept on your phone and used for its later translations. You can
+    see and delete them in Settings › Corrections and dictionaries.</li>
+<li><b>Sent to help everyone, only if you tick it:</b> the dialog has a box "Also send it, without your
+    name". If it is ticked, we receive the text you corrected, your correction, the two languages, the time,
+    and a one-way code the app derives from a random number it made on your phone, so that each phone
+    counts once. We do not receive your name, account, contacts or location. It is stored in our helper's
+    database on Cloudflare. A correction is shown to other people only after several different phones
+    agree on it, and only as text (never with who suggested it). Words the app's offensive-word lists
+    catch are refused. Please send only corrections with nothing personal in them; for longer sentences the
+    box starts unticked.</li>
+<li><b>Taking it back:</b> Settings › Corrections and dictionaries › "Take back what I sent" deletes
+    every correction your phone sent. Otherwise they are kept while the feature exists. To stop the
+    helper being flooded, it keeps a daily count per phone code and per network address, stored only as a
+    one-way hash mixed with the date and deleted after two days.</li>
+<li><b>Other people's corrections:</b> unless you turn it off in the same place, once a day the phone
+    asks our helper for the published corrections for the language pairs you translate. Only the two
+    language codes are sent.</li>
 </ul>
 </section>
 
