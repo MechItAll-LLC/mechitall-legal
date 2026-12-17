@@ -1,7 +1,7 @@
 <div class="app-intro">
-<div class="updated">Effective date: November 7, 2026  ·  Last updated: November 23, 2026<br/>Applies to H.O.L.D.S. — Heroes of Legendary Dungeons Sought, on Android, Windows and the web, and these web pages</div>
+<div class="updated">Effective date: November 7, 2026  ·  Last updated: December 16, 2026<br/>Applies to H.O.L.D.S. — Heroes of Legendary Dungeons Sought, on Android, Windows and the web, and these web pages</div>
 <div class="lede"><p>H.O.L.D.S. is an open-world online RPG. You build a secret hideout, raid others, tame and breed monsters, and join clans.</p>
-<p><strong>In short:</strong> you don't have to give us your real name or email. Linking a Google account is optional. When you play online, the game creates a random ID and stores your adventurer's name, level, gold, rank and arena stats, your hideout and dungeon layouts, and what you post on the forums. Boards, forums and the Who's playing list (name and level, which you can turn off) are public to other players. The game doesn't use your real-world location. Group chat is visible to that group. There are no ads or analytics, we don't sell your data, and you can delete it from inside the game.</p></div>
+<p><strong>In short:</strong> you don't have to give us your real name or email. Linking a Google account is optional. When you play online, the game creates a random ID and stores your adventurer's name, level, gold, rank and arena stats, your hideout and dungeon layouts, and what you post on the forums. Boards, forums and the Who's playing list (name and level, which you can turn off) are public to other players. The game doesn't use your real-world location. Group chat is visible to that group. There are no ads or analytics, and we don't sell your data. Error reports go to Sentry only if you turn on "Help improve the game". You can delete your data from inside the game.</p></div>
 </div>
 
 <section id="holds-privacy-who">
@@ -54,7 +54,8 @@
 <ul>
 <li>No phone number or payment details. No email address or name unless you choose to link Google.</li>
 <li>No precise location, and no location at all unless you switch on real-world exploring (see section 3). No contacts, photos, files, camera or microphone access.</li>
-<li>No advertising ID, ads, crash-reporting or third-party tracking tools. If you turn on "Help improve the game" (off by default), the game sends counts of a few milestones, such as how many tutorial steps were reached that day, and reports of errors in the game (the error text, where in the game it happened and the game version). Both are added to daily totals with no ID, name or device information attached.</li>
+<li>No advertising ID, ads or third-party tracking tools. If you turn on "Help improve the game" (off by default), the game sends counts of a few milestones, such as how many tutorial steps were reached that day, and reports of errors in the game (the error text, where in the game it happened and the game version). Both are added to daily totals with no ID, name or device information attached.</li>
+<li>Error reports to Sentry: with "Help improve the game" on, the same error reports (at most 40 per session) also go to Sentry, our error-reporting provider: the error text, where in the game it happened, the game version, the operating system (for example Android or Windows), the graphics mode, the game's language setting and the time. No online ID, adventurer name, device identifier, location, screenshot or saved files are attached, and we have told Sentry not to store IP addresses. Turning the setting off stops them.</li>
 <li>Hostile language: forum posts, chat and messages between friends may be checked by a safety model (Llama Guard) on Cloudflare Workers AI, the same provider that runs the game server. Only the message text is checked, nothing else about you; Cloudflare doesn't use it for training. Messages it flags as harmful are refused.</li>
 <li>Translation: when you tap Translate on a post or chat line, that message's text is sent to a language model on Cloudflare Workers AI and the translation is kept with the post so other readers get the same copy. Nothing else about you or the author is sent.</li>
 <li>Reports: when someone reports a post or messages, the game may send its owner a notice that a report is waiting (how many are open). The notice never includes the message, names or anything else about the players.</li>
@@ -75,12 +76,12 @@
 
 <section id="holds-privacy-share">
 <h3>7. Who we share it with</h3>
-<p>Our service providers store and process this data for us under their data processing terms: Google (Firebase Authentication, including Google sign-in; Realtime Database; Hosting; Firebase Cloud Messaging for push alerts) and Cloudflare (Workers and D1, which run the game server and hold the online data). We may disclose information if the law requires it or to protect players' safety. We don't otherwise share personal information. If you download the game from Google Play, Google handles your account and download under its own privacy policy.</p>
+<p>Our service providers store and process this data for us under their data processing terms: Google (Firebase Authentication, including Google sign-in; Realtime Database; Hosting; Firebase Cloud Messaging for push alerts) and Cloudflare (Workers and D1, which run the game server and hold the online data). If you turn on "Help improve the game", Sentry (Functional Software, Inc., USA) processes error reports for us under its data processing terms. We may disclose information if the law requires it or to protect players' safety. We don't otherwise share personal information. If you download the game from Google Play, Google handles your account and download under its own privacy policy.</p>
 </section>
 
 <section id="holds-privacy-keep">
 <h3>8. How long we keep it</h3>
-<p>We keep your online data until you delete it. Moderation reports are kept while they are needed to review a post and handle repeat abuse, and can contain a copy of the reported text. Google's documentation says it keeps logged IP addresses for a few weeks at most, and removes deleted account data from backups within 180 days; Cloudflare's database keeps a 30-day point-in-time recovery history. See <a href="{{link:delete}}">Delete your data</a>.</p>
+<p>We keep your online data until you delete it. Moderation reports are kept while they are needed to review a post and handle repeat abuse, and can contain a copy of the reported text. Google's documentation says it keeps logged IP addresses for a few weeks at most, and removes deleted account data from backups within 180 days; Cloudflare's database keeps a 30-day point-in-time recovery history. Sentry deletes error reports automatically after 90 days at most. See <a href="{{link:delete}}">Delete your data</a>.</p>
 </section>
 
 <section id="holds-privacy-rights">
@@ -101,7 +102,7 @@
 
 <section id="holds-privacy-transfers">
 <h3>11. Security and international transfers</h3>
-<p>Data is sent encrypted (HTTPS). Only our game server can read or write the online database; the game can't touch it directly. Google and Cloudflare may process data in the United States and other countries; where required, we rely on the standard contractual clauses in their terms.</p>
+<p>Data is sent encrypted (HTTPS). Only our game server can read or write the online database; the game can't touch it directly. Google, Cloudflare and Sentry may process data in the United States and other countries; where required, we rely on the standard contractual clauses in their terms.</p>
 </section>
 
 <section id="holds-privacy-changes">
