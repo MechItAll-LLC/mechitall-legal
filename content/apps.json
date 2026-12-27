@@ -93,6 +93,15 @@
    "platforms": "Android, Chrome, Edge, Firefox, Windows, macOS, Linux",
    "min_age": 13,
    "home": "https://mechitall.com/apps/blocknkleis"
+  },
+  {
+   "id": "brawlistic",
+   "name": "Brawlistic",
+   "about": "Family throwing battle: look around the arena by moving your phone",
+   "package": "com.brawlistic.game",
+   "platforms": "Android, Windows, web",
+   "min_age": 6,
+   "home": "https://mechitall.com/apps/brawlistic"
   }
  ]
 }
